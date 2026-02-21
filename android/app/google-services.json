@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "462451300792",
+    "project_id": "e-commerce-notifications-adf9c",
+    "storage_bucket": "e-commerce-notifications-adf9c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:462451300792:android:29c8a144a58364196b574d",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce503"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJIhM7F8OFxvHBuXan98EUa692vHDb1dw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
